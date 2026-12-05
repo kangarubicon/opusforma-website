@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" font-family="Archivo, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#0C0E0E" stroke-opacity=".18" stroke-width="1.4"></line>
+    </pattern>
+  </defs>
+  <rect width="1200" height="560" fill="#FFFFFF"></rect>
+
+  
+  <rect x="120" y="150" width="960" height="220" fill="none" stroke="#666964" stroke-width="1.5" stroke-dasharray="8 6"></rect>
+
+  
+  <rect x="120" y="370" width="960" height="70" fill="#E4E4E0"></rect>
+  <rect x="120" y="370" width="960" height="70" fill="url(#h)"></rect>
+  <rect x="120" y="370" width="960" height="70" fill="none" stroke="#0C0E0E" stroke-width="2.5"></rect>
+
+  
+  <polyline points="440,400 520,400 600,190 680,400 760,400" fill="none" stroke="#0C0E0E" stroke-width="9" stroke-linejoin="miter" stroke-linecap="butt"></polyline>
+  
+  <circle cx="600" cy="182" r="16" fill="#0C0E0E"></circle>
+  
+  <circle cx="523" cy="350" r="14" fill="#0C0E0E"></circle>
+  <circle cx="677" cy="350" r="14" fill="#0C0E0E"></circle>
+
+  
+  <g stroke="#0C0E0E" stroke-width="1.5">
+    <line x1="92" y1="370" x2="112" y2="370"></line>
+    <line x1="92" y1="440" x2="112" y2="440"></line>
+    <line x1="102" y1="370" x2="102" y2="440"></line>
+    <path d="M97 380 L102 370 L107 380 M97 430 L102 440 L107 430" fill="none"></path>
+  </g>
+  <text x="84" y="412" text-anchor="end" font-size="20" font-weight="500" fill="#0C0E0E">25 mm</text>
+
+  
+  <g stroke="#666964" stroke-width="1.2" fill="none">
+    <polyline points="618,176 700,96 760,96"></polyline>
+    <polyline points="510,346 400,300 330,300"></polyline>
+    <polyline points="580,400 560,500 480,500"></polyline>
+    <polyline points="900,405 880,500 900,500"></polyline>
+    <polyline points="1040,150 1040,98"></polyline>
+  </g>
+  <g font-size="19" fill="#0C0E0E">
+    <text x="768" y="102">Top chord bar</text>
+    <text x="322" y="306" text-anchor="end">Bottom chord bars</text>
+    <text x="472" y="506" text-anchor="end">Truss feet cast into the plate</text>
+    <text x="908" y="506">25 mm UHPC baseplate</text>
+    <text x="1088" y="66" text-anchor="end">Cast-in-place slab,</text>
+    <text x="1088" y="88" text-anchor="end">poured on site</text>
+  </g>
+  <g font-family="IBM Plex Mono, Menlo, monospace" font-size="13" letter-spacing="2" fill="#666964">
+    <text x="120" y="40">CROSS SECTION · UHPC FLOOR PLATE · OF-FL</text>
+    <text x="120" y="536">ILLUSTRATIVE · NOT TO SCALE · BAR SIZES AND TRUSS HEIGHT BY ENGINEER</text>
+  </g>
+</svg>
