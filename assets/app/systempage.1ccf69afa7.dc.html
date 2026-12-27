@@ -1,0 +1,368 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<x-dc>
+<helmet>
+<style>body{margin:0}
+img[data-zoom]{cursor:zoom-in}
+.ph img:focus-visible{outline:2px solid #CDEB3C;outline-offset:-6px;box-shadow:0 0 0 0 transparent}
+.of-sw{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:var(--space-3);margin:0;padding:0;border:0;background:none;font:inherit;letter-spacing:inherit;color:inherit;text-align:left;cursor:pointer}
+.of-sw-c{display:block;position:relative;overflow:hidden;height:140px;border-radius:var(--radius-sm);border:1px solid var(--border-default);outline-offset:2px;transition:border-color var(--duration-base) var(--ease-standard)}
+.of-sw:hover .of-sw-c{border-color:var(--border-strong)}
+.of-sw[aria-pressed=true] .of-sw-c{border-color:var(--ink);outline:1px solid var(--ink)}
+.of-sw:focus-visible{outline:2px solid #0C0E0E;outline-offset:6px}
+.of-sw-t{display:flex;flex-direction:column;gap:2px}
+.of-lb{position:fixed;inset:0;z-index:1000;background:rgba(12,14,14,.94);display:flex;align-items:center;justify-content:center;padding:64px 80px;box-sizing:border-box;opacity:0;transition:opacity 220ms cubic-bezier(.2,0,0,1)}
+.of-lb.on{opacity:1}
+.of-lb figure{margin:0;height:100%;max-width:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.of-lb img{display:block;max-width:100%;max-height:calc(100% - 40px);min-height:0;object-fit:contain;background:#FFFFFF;border-radius:2px}
+.of-lb figcaption{font:500 11px/1.4 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#DADAD6;text-align:center}
+.of-lb button{position:absolute;width:48px;height:48px;border:1px solid rgba(251,251,250,.3);border-radius:2px;background:transparent;color:#FBFBFA;font:400 22px/1 Archivo,sans-serif;cursor:pointer}
+.of-lb button:hover{background:rgba(251,251,250,.1)}
+.of-lb button:focus-visible{outline:2px solid #CDEB3C;outline-offset:2px}
+.of-lb-x{top:16px;right:16px}.of-lb-p{left:16px;top:50%;margin-top:-24px}.of-lb-n{right:16px;top:50%;margin-top:-24px}
+@media(max-width:600px){.of-lb{padding:76px 12px}.of-lb-p,.of-lb-n{top:auto;bottom:16px;margin:0}}
+@media(prefers-reduced-motion:reduce){.of-lb{transition:none}}
+.spec-long>.spec-main{flex:1 1 100%!important}
+.spec-long>.spec-side{flex:1 1 100%!important;flex-direction:row!important;flex-wrap:wrap}
+.spec-long>.spec-side>div{flex:1 1 320px}
+.ph{overflow:hidden;border-radius:2px}.ph img{transition:transform 700ms cubic-bezier(.2,0,0,1)}.ph:hover img,.ph:focus-within img{transform:scale(1.035)}
+.xs-fig{view-timeline:--xs}@media(max-width:719px){.xs-fig{overflow-x:auto}.xs-fig>svg{min-width:720px}}
+@keyframes xsDraw{to{stroke-dashoffset:0}}
+@keyframes xsPop{from{transform:scale(0);opacity:0}to{transform:none;opacity:1}}
+@keyframes xsFade{from{opacity:0}to{opacity:1}}
+@supports (animation-timeline:view()){
+.xs-draw{stroke-dasharray:610;stroke-dashoffset:610;animation:xsDraw linear both;animation-timeline:--xs;animation-range:entry 40% cover 45%}
+.xs-pop{transform-box:fill-box;transform-origin:center;animation:xsPop linear both;animation-timeline:--xs;animation-range:cover 30% cover 48%}
+.xs-fade{animation:xsFade linear both;animation-timeline:--xs;animation-range:cover 35% cover 52%}
+.xs-slab{animation:xsFade linear both;animation-timeline:--xs;animation-range:cover 25% cover 40%}
+}
+.spec-main table td:last-child{white-space:normal!important;text-wrap:pretty;min-width:9em}
+.spec-main table th{width:32%!important}
+@media(min-width:720px){.spec-main table td:nth-of-type(1){white-space:nowrap}}
+@media(max-width:900px){.fin-grid{grid-template-columns:repeat(var(--fin-half),minmax(0,1fr))!important}}@media(max-width:600px){.fin-grid{grid-template-columns:1fr 1fr!important;gap:12px!important}}.rel-cards>*{display:flex!important;flex-direction:column;height:auto!important}.rel-cards>*>a{flex:1 1 auto}.rel-cards a>div:last-child{flex:1 1 auto}.rel-cards a>div:last-child>span:last-child{margin-top:auto!important;padding-top:8px}
+@media(max-width:719px){.spec-main table tr{display:grid;grid-template-columns:40% minmax(0,1fr);column-gap:12px}.spec-main table th{grid-row:span 2;width:auto!important;padding-bottom:0!important}.spec-main table td:nth-of-type(1){padding-bottom:4px!important}.spec-main table td:last-child{grid-column:2;text-align:left!important;padding-top:0!important;min-width:0}.spec-main table th+td:last-child{grid-column:2}}
+@media(prefers-reduced-motion:reduce){.xs-draw,.xs-pop,.xs-fade,.xs-slab,.ph img{animation:none!important;transition:none!important;stroke-dashoffset:0!important}}
+</style>
+</helmet>
+<div style="font-family:'Archivo','Helvetica Neue',Arial,sans-serif;color:#0C0E0E;background:#FBFBFA">
+<dc-import name="SiteHeader" current="{{ slug }}" hint-size="100%,72px"></dc-import>
+<main id="main">
+<section style="max-width:1240px;margin:0 auto;padding:40px 32px 0">
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Breadcrumbs" items="{{ crumbs }}" hint-size="100%,20px"></x-import>
+</section>
+<section aria-labelledby="sys-h1" style="max-width:1240px;margin:0 auto;padding:48px 32px 0;display:flex;flex-wrap:wrap;gap:40px 64px;align-items:stretch">
+<div style="flex:7 1 440px;min-width:0;display:flex;flex-direction:column;justify-content:flex-end">
+<div class="of-in" style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#666964;margin-bottom:24px">/ {{ num }} — {{ short }} · {{ code }}</div>
+<h1 id="sys-h1" class="of-in d1" style="margin:0;font-weight:500;font-size:clamp(40px,5.6vw,80px);line-height:.98;letter-spacing:-.035em;text-wrap:balance">{{ title }}</h1>
+<p class="of-in d2" style="margin:20px 0 0;font-size:22px;line-height:1.35;font-weight:500;letter-spacing:-.01em">{{ headline }}</p>
+<p class="of-in d2" style="margin:16px 0 0;font-size:17px;line-height:1.55;color:#4F524F;max-width:600px;text-wrap:pretty">{{ intro }}</p>
+<div class="of-in d3" style="display:flex;flex-wrap:wrap;gap:12px;margin-top:32px">
+<a href="{{ pdf }}" download="{{ pdfName }}" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;background:#0C0E0E;color:#FBFBFA;border-radius:2px;font-weight:500;text-decoration:none">Download data sheet <x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="download" size="{{ 18 }}" hint-size="18px,18px"></x-import></a>
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Button" href="/contact/#type=other" variant="secondary" icon="arrow-right" hint-size="200px,48px">Talk to the trade desk</x-import>
+</div>
+</div>
+<div class="of-wipe" style="flex:5 1 340px;min-height:420px;border-radius:2px;position:relative;overflow:hidden;background:{{ swatch }}">
+<sc-if value="{{ hasHero }}" hint-placeholder-val="{{ false }}">
+<img src="{{ hero }}" alt="{{ heroAlt }}" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+</sc-if>
+<sc-if value="{{ hasHeroNote }}" hint-placeholder-val="{{ false }}">
+<span style="position:absolute;left:16px;bottom:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#0C0E0E;background:rgba(251,251,250,.85);padding:4px 8px;border-radius:2px">{{ heroNote }}</span>
+</sc-if>
+<sc-if value="{{ noHero }}" hint-placeholder-val="{{ true }}">
+<span aria-hidden="true" style="position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,rgba(12,14,14,.08) 0 1px,transparent 1px 12px)"></span>
+<span aria-hidden="true" style="position:absolute;inset:0;background:linear-gradient(158deg,rgba(255,255,255,.45) 0%,rgba(255,255,255,0) 38%)"></span>
+<span style="position:absolute;left:16px;bottom:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#0C0E0E;background:rgba(251,251,250,.85);padding:4px 8px;border-radius:2px">Indicative colour · {{ short }}</span>
+</sc-if>
+</div>
+</section>
+
+<sc-if value="{{ hasRooms }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="rm-h" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:28px">
+<h2 id="rm-h" class="rv" style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-.035em">{{ roomsTitle }}</h2>
+<span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#666964">{{ roomsNote }}</span>
+</div>
+<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:16px">
+<sc-for list="{{ rooms }}" as="p" hint-placeholder-count="3">
+<figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+<div class="ph"><img loading="lazy" decoding="async" data-zoom="rooms" tabindex="0" src="{{ p.src }}" alt="{{ p.alt }}" style="display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:2px;background:#EFEFEC"></div>
+<figcaption style="font-size:15px;line-height:1.5;color:#4F524F"><b style="color:#0C0E0E;font-weight:500">{{ p.title }}</b> {{ p.cap }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ hasDiagram }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="dg-h" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.SectionLabel" index="A" hint-size="100%,20px">Section</x-import>
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:end;margin:32px 0 28px">
+<h2 id="dg-h" class="rv" style="margin:0;flex:7 1 420px;font-weight:500;font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-.035em">{{ diagramTitle }}</h2>
+<p class="rv" style="margin:0;flex:5 1 300px;font-size:16px;line-height:1.55;color:#4F524F">{{ diagramBody }}</p>
+</div>
+<figure class="xs-fig" style="margin:0;background:#FFFFFF;border:1px solid #DADAD6;border-radius:2px;padding:16px">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" role="img" aria-label="{{ diagramAlt }}" style="display:block;width:100%;height:auto" font-family="Archivo, Helvetica, Arial, sans-serif">
+  <defs>
+    <pattern id="h" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#0C0E0E" stroke-opacity=".18" stroke-width="1.4"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="560" fill="#FFFFFF"/>
+
+  
+  <rect class="xs-slab" x="120" y="150" width="960" height="220" fill="none" stroke="#666964" stroke-width="1.5" stroke-dasharray="8 6"/>
+
+  
+  <rect x="120" y="370" width="960" height="70" fill="#E4E4E0"/>
+  <rect x="120" y="370" width="960" height="70" fill="url(#h)"/>
+  <rect x="120" y="370" width="960" height="70" fill="none" stroke="#0C0E0E" stroke-width="2.5"/>
+
+  
+  <polyline class="xs-draw" points="440,400 520,400 600,190 680,400 760,400" fill="none" stroke="#0C0E0E" stroke-width="9" stroke-linejoin="miter" stroke-linecap="butt"/>
+  
+  <circle class="xs-pop" cx="600" cy="182" r="16" fill="#0C0E0E"/>
+  
+  <circle class="xs-pop" cx="523" cy="350" r="14" fill="#0C0E0E"/>
+  <circle class="xs-pop" cx="677" cy="350" r="14" fill="#0C0E0E"/>
+
+  
+  <g stroke="#0C0E0E" stroke-width="1.5">
+    <line x1="92" y1="370" x2="112" y2="370"/>
+    <line x1="92" y1="440" x2="112" y2="440"/>
+    <line x1="102" y1="370" x2="102" y2="440"/>
+    <path d="M97 380 L102 370 L107 380 M97 430 L102 440 L107 430" fill="none"/>
+  </g>
+  <text x="84" y="412" text-anchor="end" font-size="20" font-weight="500" fill="#0C0E0E">25 mm</text>
+
+  
+  <g class="xs-fade" stroke="#666964" stroke-width="1.2" fill="none">
+    <polyline points="618,176 700,96 760,96"/>
+    <polyline points="510,346 400,300 330,300"/>
+    <polyline points="580,400 560,500 480,500"/>
+    <polyline points="900,405 880,500 900,500"/>
+    <polyline points="1040,150 1040,98"/>
+  </g>
+  <g class="xs-fade" font-size="19" fill="#0C0E0E">
+    <text x="768" y="102">Top chord bar</text>
+    <text x="322" y="306" text-anchor="end">Bottom chord bars</text>
+    <text x="472" y="506" text-anchor="end">Truss feet cast into the plate</text>
+    <text x="908" y="506">25 mm UHPC baseplate</text>
+    <text x="1088" y="66" text-anchor="end">Cast-in-place slab,</text>
+    <text x="1088" y="88" text-anchor="end">poured on site</text>
+  </g>
+  <g font-family="IBM Plex Mono, Menlo, monospace" font-size="13" letter-spacing="2" fill="#666964">
+    <text x="120" y="40">CROSS SECTION · UHPC FLOOR PLATE · OF-FL</text>
+    <text x="120" y="536">AUSTRALIAN DESIGN · 12 MM CHORD BARS · NOT TO SCALE</text>
+  </g>
+</svg>
+</figure>
+</section>
+</sc-if>
+
+<sc-if value="{{ hasPhotos }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="ph-h" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:28px">
+<h2 id="ph-h" class="rv" style="margin:0;font-weight:500;font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-.035em">{{ photosTitle }}</h2>
+<span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#666964">{{ photosNote }}</span>
+</div>
+<div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax({{ photosMin }},1fr));gap:16px">
+<sc-for list="{{ photos }}" as="p" hint-placeholder-count="3">
+<figure style="margin:0;display:flex;flex-direction:column;gap:10px">
+<div class="ph"><img loading="lazy" decoding="async" data-zoom="photos" tabindex="0" src="{{ p.src }}" alt="{{ p.alt }}" style="display:block;width:100%;aspect-ratio:{{ photosAspect }};object-fit:cover;border-radius:2px;background:#EFEFEC"></div>
+<figcaption style="font-size:15px;line-height:1.5;color:#4F524F"><b style="color:#0C0E0E;font-weight:500">{{ p.title }}</b> {{ p.cap }}</figcaption>
+</figure>
+</sc-for>
+</div>
+</section>
+</sc-if>
+
+<sc-if value="{{ hasCompare }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="cmp-h" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.SectionLabel" index="A" hint-size="100%,20px">Surface</x-import>
+<div style="display:flex;flex-wrap:wrap;gap:24px 64px;align-items:end;margin:32px 0 28px">
+<h2 id="cmp-h" class="rv" style="margin:0;flex:7 1 420px;font-weight:500;font-size:clamp(32px,4vw,48px);line-height:1;letter-spacing:-.035em">Honed or high-gloss.</h2>
+<p class="rv" style="margin:0;flex:5 1 300px;font-size:16px;line-height:1.55;color:#4F524F">The optional two-pack coating closes the surface and deepens the aggregate. Drag the handle to compare.</p>
+</div>
+<div class="rv" style="position:relative;aspect-ratio:16/7;border-radius:2px;overflow:hidden;background:#C9CAC5">
+<img loading="lazy" decoding="async" src="/assets/9bee4cb02b4fcea5aded6a1afc43692b.jpg" alt="Basalt UHPC slab with a honed finish" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block">
+<img loading="lazy" decoding="async" src="/assets/879ca2e747527a185e4a41d27ea72712.jpg" alt="Basalt UHPC slab with the high-gloss coating, factory photo" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;clip-path:{{ clip }}">
+<div aria-hidden="true" style="position:absolute;top:0;bottom:0;left:{{ splitPct }};width:2px;background:#FBFBFA;box-shadow:0 0 0 1px rgba(12,14,14,.25)"></div>
+<span style="position:absolute;left:16px;top:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:rgba(251,251,250,.88);padding:4px 8px;border-radius:2px">Coated</span>
+<span style="position:absolute;right:16px;top:14px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:rgba(251,251,250,.88);padding:4px 8px;border-radius:2px">Honed</span>
+</div>
+<label for="cmp-range" style="display:flex;flex-wrap:wrap;align-items:center;gap:12px 24px;margin-top:16px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#666964">Compare coated and honed
+<input id="cmp-range" type="range" min="0" max="100" value="{{ split }}" onInput="{{ onSplit }}" onChange="{{ onSplit }}" style="flex:1 1 260px;accent-color:#0C0E0E;min-height:44px"></label>
+<p style="margin:8px 0 0;font-size:13px;color:#666964">A coated Basalt slab, photographed in the factory. The honed side is the same photo with the gloss removed digitally.</p>
+</section>
+</sc-if>
+
+<sc-if value="{{ hasFinishes }}" hint-placeholder-val="{{ false }}">
+<section aria-labelledby="fin-h" style="max-width:1240px;margin:0 auto;padding:96px 32px 0">
+<div style="display:flex;flex-wrap:wrap;gap:12px 32px;align-items:end;justify-content:space-between;margin-bottom:28px">
+<h2 id="fin-h" class="rv" style="margin:0;font-weight:500;font-size:32px;letter-spacing:-.03em">{{ finishHeading }}</h2>
+<p aria-live="polite" style="margin:0;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#666964">Selected: {{ finishLabel }}</p>
+</div>
+<div class="rv fin-grid" style="display:grid;grid-template-columns:repeat({{ finCols }},minmax(0,1fr));--fin-half:{{ finHalf }};gap:16px">
+<sc-for list="{{ finishes }}" as="f" hint-placeholder-count="4">
+<button type="button" class="of-sw" onClick="{{ f.pick }}" aria-pressed="{{ f.pressed }}">
+<span class="of-sw-c" style="background:{{ f.color }};box-shadow:{{ f.shadow }}"><sc-if value="{{ f.gloss }}" hint-placeholder-val="{{ false }}"><span aria-hidden="true" style="position:absolute;inset:0;background:var(--gloss-sheen)"></span></sc-if></span>
+<span class="of-sw-t"><span style="font-size:var(--text-body-s);color:var(--text-primary)">{{ f.name }}</span><span style="font-family:var(--font-mono);font-size:var(--text-caption);letter-spacing:var(--tracking-mono);color:var(--text-tertiary)">{{ f.code }}</span></span>
+</button>
+</sc-for>
+</div>
+<p style="margin:16px 0 0;font-size:13px;color:#666964">Colours are indicative. Book a viewing of the display before you specify. Finish codes to be confirmed.</p>
+</section>
+</sc-if>
+
+<section aria-labelledby="spec-h" class="{{ specLayout }}" style="max-width:1240px;margin:0 auto;padding:96px 32px 0;display:flex;flex-wrap:wrap;gap:48px 64px;align-items:start">
+<div class="rv spec-wrap spec-main" style="flex:7 1 480px;min-width:0">
+<h2 id="spec-h" style="margin:0 0 24px;font-weight:500;font-size:32px;letter-spacing:-.03em">Performance and properties.</h2>
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.SpecTable" dc-props="{{ specProps }}" hint-size="100%,440px"></x-import>
+<div style="margin-top:20px">
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Callout" tone="{{ calloutTone }}" title="{{ calloutTitle }}" hint-size="100%,110px">{{ calloutBody }}</x-import>
+</div>
+</div>
+<div class="spec-side" style="flex:5 1 320px;min-width:0;display:flex;flex-direction:column;gap:40px">
+<div class="rv">
+<h2 style="margin:0 0 16px;font-weight:500;font-size:24px;letter-spacing:-.02em">Where it's used.</h2>
+<ul style="margin:0;padding:0;list-style:none;border-top:1px solid #DADAD6">
+<sc-for list="{{ uses }}" as="u" hint-placeholder-count="4">
+<li style="display:flex;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid #DADAD6;font-size:16px"><x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="check" size="{{ 18 }}" hint-size="18px,18px"></x-import>{{ u.text }}</li>
+</sc-for>
+</ul>
+</div>
+<div class="rv">
+<h2 style="margin:0 0 16px;font-weight:500;font-size:24px;letter-spacing:-.02em">Handling and installation.</h2>
+<ul style="margin:0;padding:0;list-style:none;border-top:1px solid #DADAD6">
+<sc-for list="{{ notes }}" as="u" hint-placeholder-count="3">
+<li style="display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-bottom:1px solid #DADAD6;font-size:16px;line-height:1.45"><x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="info" size="{{ 18 }}" hint-size="18px,18px"></x-import>{{ u.text }}</li>
+</sc-for>
+</ul>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="dl-h" style="margin-top:112px;background:#EFEFEC;border-top:2px solid #0C0E0E">
+<div style="max-width:1240px;margin:0 auto;padding:72px 32px;display:flex;flex-wrap:wrap;gap:32px 64px;align-items:center;justify-content:space-between">
+<div style="flex:1 1 420px">
+<h2 id="dl-h" style="margin:0;font-weight:500;font-size:32px;letter-spacing:-.03em">Specifying {{ title }}?</h2>
+<p style="margin:12px 0 0;font-size:16px;line-height:1.55;color:#4F524F;max-width:520px">Download the data sheet, book a viewing of the display, or ask about lead times and pricing.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<a href="{{ pdf }}" download="{{ pdfName }}" style="display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 20px;background:#0C0E0E;color:#FBFBFA;border-radius:2px;font-weight:500;text-decoration:none">Data sheet, PDF <x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="download" size="{{ 18 }}" hint-size="18px,18px"></x-import></a>
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Button" href="/contact/" variant="secondary" icon="arrow-right" hint-size="180px,48px">Book a viewing</x-import>
+</div>
+</div>
+</section>
+
+<section aria-labelledby="rel-h" style="max-width:1240px;margin:0 auto;padding:96px 32px 112px">
+<h2 id="rel-h" style="margin:0 0 28px;font-weight:500;font-size:32px;letter-spacing:-.03em">Other systems.</h2>
+<div class="rel-cards" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:24px">
+<sc-for list="{{ related }}" as="r" hint-placeholder-count="3">
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.ProductCard" href="{{ r.page }}" title="{{ r.title }}" category="{{ r.cat }}" description="{{ r.intro }}" swatch="{{ r.swatch }}" hint-size="100%,380px"></x-import>
+</sc-for>
+</div>
+</section>
+</main>
+<dc-import name="SiteFooter" hint-size="100%,440px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"system":{"editor":"enum","options":["benchtops","flooring","tiles","premix"],"default":"benchtops"},"$preview":{"width":1440,"height":4200}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { split: 50, finish: null }; }
+  componentDidMount() { this.setupZoom(); }
+  componentWillUnmount() { if (this.teardownZoom) this.teardownZoom(); }
+  setupZoom() {
+    const onClick = (e) => { const t = e.target && e.target.closest ? e.target.closest('img[data-zoom]') : null; if (!t || this.lb) return; e.preventDefault(); this.openZoom(t); };
+    const onKey = (e) => { if ((e.key === 'Enter' || e.key === ' ') && e.target && e.target.matches && e.target.matches('img[data-zoom]') && !this.lb) { e.preventDefault(); this.openZoom(e.target); } };
+    document.addEventListener('click', onClick);
+    document.addEventListener('keydown', onKey);
+    this.teardownZoom = () => { document.removeEventListener('click', onClick); document.removeEventListener('keydown', onKey); if (this.closeZoom) this.closeZoom(); };
+  }
+  openZoom(t) {
+    let imgs, i;
+    if (t.hasAttribute('data-zoom-stack')) {
+      imgs = Array.from(t.parentNode.querySelectorAll('img[data-zoom]'));
+      i = imgs.findIndex((x) => parseFloat(getComputedStyle(x).opacity) > 0.5);
+    } else {
+      imgs = Array.from(document.querySelectorAll('img[data-zoom="' + t.getAttribute('data-zoom') + '"]'));
+      i = imgs.indexOf(t);
+    }
+    if (i < 0) i = Math.max(0, imgs.indexOf(t));
+    const items = imgs.map((x) => ({ src: x.getAttribute('data-full') || x.currentSrc || x.src, alt: x.alt || '' }));
+    const ov = document.createElement('div');
+    ov.className = 'of-lb';
+    ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-modal', 'true'); ov.setAttribute('aria-label', 'Enlarged image');
+    const mk = (cls, label, text) => { const b = document.createElement('button'); b.type = 'button'; b.className = cls; b.setAttribute('aria-label', label); b.textContent = text; return b; };
+    const fig = document.createElement('figure'), im = document.createElement('img'), cap = document.createElement('figcaption');
+    fig.appendChild(im); fig.appendChild(cap);
+    const x = mk('of-lb-x', 'Close', '×'), p = mk('of-lb-p', 'Previous image', '←'), n = mk('of-lb-n', 'Next image', '→');
+    ov.appendChild(fig); ov.appendChild(x);
+    if (items.length > 1) { ov.appendChild(p); ov.appendChild(n); }
+    const show = (k) => { i = (k + items.length) % items.length; im.src = items[i].src; im.alt = items[i].alt; cap.textContent = items[i].alt + (items.length > 1 ? '  ·  ' + (i + 1) + ' / ' + items.length : ''); };
+    show(i);
+    if (window.innerHeight > (window.screen && screen.height ? screen.height : 1000) * 1.3) {
+      const top = Math.max(0, t.getBoundingClientRect().top + window.scrollY - 160);
+      ov.style.position = 'absolute'; ov.style.top = top + 'px'; ov.style.bottom = 'auto'; ov.style.height = Math.min(window.innerHeight - top, 900) + 'px';
+    }
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const key = (e) => { if (e.key === 'Escape') close(); else if (e.key === 'ArrowLeft' && items.length > 1) show(i - 1); else if (e.key === 'ArrowRight' && items.length > 1) show(i + 1); else if (e.key === 'Tab') { const f = Array.from(ov.querySelectorAll('button')); const a = f.indexOf(document.activeElement); e.preventDefault(); f[(a + (e.shiftKey ? -1 : 1) + f.length) % f.length].focus(); } };
+    const close = () => { document.removeEventListener('keydown', key, true); ov.classList.remove('on'); document.body.style.overflow = prevOverflow; setTimeout(() => ov.remove(), 220); this.lb = null; this.closeZoom = null; if (t.focus) t.focus({ preventScroll: true }); };
+    x.addEventListener('click', close);
+    p.addEventListener('click', (e) => { e.stopPropagation(); show(i - 1); });
+    n.addEventListener('click', (e) => { e.stopPropagation(); show(i + 1); });
+    ov.addEventListener('click', (e) => { if (e.target === ov || e.target === fig) close(); });
+    document.addEventListener('keydown', key, true);
+    document.body.appendChild(ov);
+    requestAnimationFrame(() => ov.classList.add('on'));
+    x.focus({ preventScroll: true });
+    this.lb = ov; this.closeZoom = close;
+  }
+  pickStep() {
+    // The active step is the last one whose top has passed the upper third of the screen,
+    // so the highlight sits near the top where the eye is, beside the pinned image.
+    const view = Math.min(window.innerHeight, (window.screen && screen.height) || window.innerHeight);
+    const line = Math.max(140, view * 0.35);
+    let k = 0;
+    this.stepEls.forEach((el, i) => { if (el && el.getBoundingClientRect().top <= line) k = i; });
+    if (k !== this.state.step) this.setState({ step: k });
+  }
+
+  renderVals() {
+    const ALL = {"benchtops":{"slug":"benchtops","page":"/benchtops/","num":"01","code":"OF-BT","title":"Culina Range benchtops","short":"Benchtops","headline":"Benchtops that look and work like stone.","intro":"Polished high performance concrete slabs for kitchens, vanities and joinery. Lab-tested for heat, staining, chemicals and impact against the same standards used for stone surfaces.","uses":["Kitchen benchtops and islands","Waterfall ends and splashbacks","Bathroom vanities","Joinery and furniture tops"],"specs":[["Compressive strength","86.5 MPa dry · 97.6 MPa wet","ASTM C170/C170M-24a, average"],["Compressive strength","76 MPa","EN 14617-15:2005, average"],["Flexural strength","12.8 MPa","EN 14617-2:2016, average"],["Density","2,293 kg/m³","EN 14617-1:2013"],["Water absorption","0.44 %","EN 14617-1:2013"],["Impact resistance","17.5 J","EN 14617-9:2005, average"],["Abrasion resistance","38.4 mm","EN 14617-4:2012, average"],["Thermal expansion","12.0 × 10⁻⁶ /°C","EN 14617-11:2005, average"],["Thermal conductivity","0.487 W/(m·K)","EN 12664:2001"],["Boiling water","No effect","ANSI/NEMA LD 3-2005, 3.5"],["Hot oil (high temperature)","No effect","ANSI/NEMA LD 3-2005, 3.6"],["Thermal shock","No visible change","EN 14617-6:2005"],["Stain resistance","No visible change","IAPMO/ANSI Z124.6-2007, 5.2"],["Solvent resistance","No effect","IAPMO/ANSI Z124.6-2007, 5.5"],["Acid and alkali","72.5 % HCl · 97.4 % NaOH retained","EN 14617-10:2012, 50 % solution, 1 h"],["Freeze resistance","No visible defects","ASTM C1026-13(2018)"],["Slab thickness","25 mm","Standard slab"],["Mass at 25 mm","≈ 57 kg/m²","Calculated from density"],["Engineered-stone status","Concrete product","Outside the national ban definition, to be confirmed"]],"finishes":[["Bianco Fine","OF-BT-101","#EDEDE8","/assets/abe877d8112e036c8f61f6befa444d2f.jpg"],["Grigio","OF-BT-210","#C2C2BD","/assets/d6fe4f2075a6f98fb32d5b9290f61aa2.jpg"],["Basalt","OF-BT-320","#6B6E6B","/assets/75a345d9abb993593c6bcea99715b9bb.jpg"],["Carbon","OF-BT-430","#2E3130","/assets/c4030c97f7e94684fdd5f9ef022142b1.jpg"]],"notes":["Contains crystalline silica. Cut and polish wet, with on-tool extraction and respiratory protection, as set out in the safety data sheet.","Safety data sheet available from the trade desk.","Seal or coat before installation in wet areas.","Fabrication guide supplied with every order."],"swatch":"#C2C2BD","calloutTone":"info","calloutTitle":"Laboratory test results","calloutBody":"Figures are averages from laboratory testing of the Culina Range. Copies of the test reports are available from the trade desk.","caption":"OF-BT · Culina Range test results","pdf":"/assets/b630d9f27b596cb2c8342556449b1474.pdf","pdfName":"Opus-Forma-OF-BT-benchtops-data-sheet.pdf","card":"#2E3130 url(/assets/d161be781eae05f46a42aa2f8bc4eeef.jpg) center/cover","hero":"/assets/d161be781eae05f46a42aa2f8bc4eeef.jpg","heroAlt":"Kitchen island with a Carbon benchtop and waterfall ends, timber cabinetry and timber stools","roomsTitle":"Made for real rooms.","roomsNote":"Indicative imagery","rooms":[{"src":"/assets/bc74fc891c7696c3bd55e3a236398f06.jpg","alt":"Covered outdoor kitchen with Carbon benchtops, a concrete sink counter, a grill, a fireplace surround and Crystal Diamond Black pavers","title":"Outdoor kitchen.","cap":"Carbon tops around the grill and fireplace, Basalt at the sink, Crystal Diamond Black pavers."},{"src":"/assets/268b72a3ca698f2705d3a38f681a21bf.jpg","alt":"Bathroom with a Basalt benchtop on a timber vanity, two undermount basins and a freestanding bath","title":"Bathroom.","cap":"A Basalt top with two undermount basins."},{"src":"/assets/851a55111709fbf324e8358b75211ba7.jpg","alt":"Showroom with a white veined display slab and Grigio, Basalt, Carbon and Bianco Fine benchtop slabs on a concrete floor","title":"The range.","cap":"Grigio, Basalt, Carbon and Bianco Fine side by side."}]},"flooring":{"slug":"flooring","page":"/flooring/","num":"02","code":"OF-FL","title":"UHPC floor plates","short":"Flooring","headline":"Permanent formwork that becomes the ceiling.","intro":"Precast UHPC plates, 25 mm thick, with a steel truss cast in. They are craned onto beams or walls, act as the formwork for the slab poured on top, and stay in place as a flat underside ready to finish.","uses":["Multi-storey and steel-frame buildings","Mezzanines and high-ceiling floors","Modular and rural homes","Projects where formwork and propping are costly"],"specs":[["Baseplate thickness","25 mm","Australian product"],["Baseplate material","UHPC with alkali-resistant glass-fibre mesh","Product data"],["Reinforcement","Steel truss with 12 mm chord bars, feet cast into the plate","Australian design upgrade"],["Plate width","600 or 1,200 mm","Product data"],["Plate length","Made to order, up to 9 m","Product data"],["Finished slab depth","From 100 mm","Product data, engineer to confirm"],["Unpropped span during the pour","2.0 to 3.5 m, by truss design","Engineer to confirm"],["UHPC compressive strength","≥ 80 MPa","Specification minimum"],["UHPC flexural strength","≥ 12 MPa","Specification minimum"],["UHPC tensile strength","≥ 5 MPa","Specification minimum"],["Elastic modulus","≥ 38 GPa","Specification minimum"],["Glass-fibre mesh strength","≥ 1,200 N/50 mm","Both directions, minimum"],["Lift size","Up to 50 m² per crane lift","Product data"],["Load test","Passed, tested to breaking point","Australian engineers"],["Imposed load class","Per project design","AS/NZS 1170.1, per project"],["Fire rating","Not yet tested in Australia","AS 1530.4"]],"finishes":[],"notes":["Every project needs an Australian structural engineer's design.","Plates are craned in, then top reinforcement and services go in before the pour.","Plate edges butt tight. Tape the joints before pouring.","Service openings are cut on site or formed in the factory.","Truss feet are coated against corrosion before casting."],"swatch":"#A3A4A0","calloutTone":"info","calloutTitle":"Built to Australian requirements","calloutBody":"The plate is built to Australian requirements, with 12 mm chord bars and thicker sections. Fire testing in Australia is still to come. Test results are in the data sheet, available from the trade desk. UHPC material figures are from our product specification.","caption":"OF-FL · Australian design, load-tested","diagram":"/assets/1d24f5f62ec7aa99a221fed731bb592a.svg","diagramAlt":"Cross section of the floor plate: a 25 mm UHPC baseplate with the feet of a steel truss cast into it, bottom chord bars just above the plate, a top chord bar at the apex, and the cast-in-place slab poured over the top","diagramTitle":"How the plate works.","diagramBody":"The truss feet are cast into the 25 mm plate in the factory. On site, the plates sit on the supports, the slab is poured over the truss, and the plate stays as the underside of the floor. This is the Australian design, upgraded with 12 mm chord bars and thicker sections.","pdf":"/assets/8f13784cd660de7c2a65473c296c767e.pdf","pdfName":"Opus-Forma-OF-FL-flooring-data-sheet.pdf","hero":"/assets/ccc848b2f1f56442844d4636e984dbc1.jpg","heroAlt":"A UHPC floor plate in the factory, with three steel trusses cast into its upper face","photosTitle":"From factory to floor.","photosNote":"Project photos","photos":[{"src":"/assets/d613b1ed86c995fba421f15aa3002469.jpg","alt":"Floor plates stacked in the factory, trusses facing up, ready for transport","title":"Stacked and shipped.","cap":"Plates stack truss-up, so a truckload holds a large floor area."},{"src":"/assets/212b983001a8203e4af8cfb37322c96f.jpg","alt":"A large floor laid with UHPC plates on a multi-storey building, ready for top reinforcement","title":"Laid in place.","cap":"Plates are craned onto the frame edge to edge, ready for the top bars and the pour."},{"src":"/assets/b9ff60a09d03a0869eb28b3800e50a9f.jpg","alt":"The flat concrete underside of the plates seen from below, with temporary props in place","title":"The finished ceiling.","cap":"The underside stays flat and smooth, ready to finish. Props are only needed on longer spans."}],"card":"#A3A4A0 url(/assets/ccc848b2f1f56442844d4636e984dbc1.jpg) center/cover"},"tiles":{"slug":"tiles","page":"/tiles/","num":"03","code":"OF-TL","title":"UHPC floor tiles","short":"Tiles","headline":"Large-format tiles built for traffic.","intro":"Precast UHPC floor tiles up to 1.2 m, with a natural stone look. Dense and hard-wearing, for busy indoor and outdoor floors, from shopping centres and stations to homes.","uses":["Shopping centres, hotels and restaurants","Stations, airports and public buildings","Outdoor plazas, terraces and paths","Living areas, kitchens and bathrooms"],"specs":[["Compressive strength","> 90 MPa (typically 90–130)","Product data, standard curing"],["Flexural strength","> 12 MPa (typically 12–20)","Product data"],["Water absorption","< 0.3 %","Product technical data"],["Density","2.0–2.6 g/cm³","Product data"],["Wear resistance","Abrasion groove < 30 mm","Product data"],["Impact resistance","2.7–5 J/cm²","Product data"],["Frost resistance","F300 or better","Product data"],["Carbonation depth","< 1 mm","Product data"],["Moisture movement","0.01–0.02 %","Product data, wet swelling"],["Thermal conductivity","0.5–1.0 W/(m·K)","Product data"],["Sizes","Up to 1,200 mm; 300 × 300 mm available","Product data"],["Thickness","From 15 mm; 30 mm for vehicle areas","Product data"],["Slip resistance","P4 (R10–R11) achievable","Textured mould or sandblasted grooves; AS 4586 test to be confirmed"],["Warranty","5 years","Normal use and maintenance"]],"finishes":[["Crystal Diamond Black","OF-TL-106","#535551","/assets/c8eb7565b42ab127e0cb767fc54f1341.jpg"],["Daimo Grey","OF-TL-101","#65787C","/assets/431a75852d842aef2e08c6d4021e95cc.jpg"],["White Whale Grey","OF-TL-102","#617481","/assets/13bf5ecb006d7b58abf138c7eb618cc6.jpg"],["Flowing Sand Yellow","OF-TL-103","#706D5E","/assets/90624be1535e044303f41b5c2c594bcb.jpg"],["Snow Peak White","OF-TL-104","#BAB7A8","/assets/03309e4c746dd68c80e2eb5a34eb94e0.jpg"],["Golden Grain","OF-TL-105","#B99958","/assets/b200c40d2c4bbb3facc3d294f3ea4c79.jpg"]],"defaultFinish":0,"notes":["Lay with tile adhesive, or back-buttered mortar, with a bond strength of at least 0.5 MPa. Plain cement mortar is not enough.","Lay on concrete cured 28 days, or screed cured 7 days, flat within 5 mm over 2 m.","Leave 2–3 mm joints, and 5–8 mm movement joints every 8–10 m.","No foot traffic for 48 hours on mortar, or 3 days on adhesive.","Clean with water or a neutral cleaner. Avoid acid and alkaline cleaners."],"swatch":"#535551","hero":"/assets/4c430522880b5d806ece63d05ce1dc5d.jpg","heroAlt":"Living room floored in large-format Snow Peak White UHPC tiles","heroNote":"Indicative imagery · Snow Peak White","calloutTone":"warning","calloutTitle":"Product figures","calloutBody":"Figures are from our product manual and technical data. Australian slip resistance testing is still to come.","caption":"OF-TL · Product data, Rev. 1","pdf":"/assets/197668d41a8ba85f2300a030676a1c7d.pdf","pdfName":"Opus-Forma-OF-TL-tiles-data-sheet.pdf","card":"#BAB7A8 url(/assets/4c430522880b5d806ece63d05ce1dc5d.jpg) center/cover","roomsTitle":"On the floor.","roomsNote":"Indicative imagery","rooms":[{"src":"/assets/64eea85b959e05dc0aa61d1f6e5fb448.jpg","alt":"Open living room floored in large-format Snow Peak White UHPC tiles, opening onto a garden","title":"Living room.","cap":"Large-format Snow Peak White tiles running out to the terrace."},{"src":"/assets/bc74fc891c7696c3bd55e3a236398f06.jpg","alt":"Covered outdoor kitchen with Carbon benchtops, a concrete sink counter, a grill, a fireplace surround and Crystal Diamond Black pavers","title":"Outdoor kitchen.","cap":"Crystal Diamond Black pavers under a covered outdoor kitchen."}]},"premix":{"slug":"premix","page":"/premix/","num":"04","code":"OF-IS","title":"UHPC inSitu floors","short":"inSitu floors","headline":"Seamless terrazzo floors, poured in place.","intro":"A UHPC premix poured on site as a 3–15 mm decorative layer over a concrete base, then ground and polished to a terrazzo finish. Large areas go down in one pour, with no tile joints.","uses":["Shopping centres, hotels and offices","Airports, stations and schools","Pedestrian plazas and streetscapes","Industrial and warehouse floors"],"specs":[["Compressive strength","≥ 30 MPa at 3 days; ≥ 80 MPa at 28 days","Product data"],["Flexural strength","≥ 7 MPa at 3 days; ≥ 12 MPa at 28 days","Product data"],["Bond strength to base","≥ 3 MPa","Product data"],["Shrinkage","≤ 0.01 % typical","Product data"],["Flow","210–230 mm; > 190 mm after 10 min","Product data"],["Mix water","9.5–11 % by weight (1.9–2.2 L per 20 kg)","Product data; litres calculated"],["Layer thickness","3–15 mm decorative layer","Over a concrete base"],["Coverage","≈ 10.75 kg/m² per 5 mm","Slurry density 2.15 g/mL"],["Vehicle traffic","5–7 days after pouring","Depends on temperature and humidity"],["Placing temperature","0–35 °C","Shade from direct sun outdoors"],["Slip resistance","P4 achievable outdoors","Water-washed texture; AS 4586 test per batch"],["UV resistance","Inorganic, no UV breakdown","Inorganic sealer applied"],["Shelf life","3 months from manufacture","Product data"]],"finishes":[["Ash Grey","OF-IS-101","#A9AAA5"],["Crow Black","OF-IS-102","#2B2E2F"],["Clear Water","OF-IS-103","#C9C8C2"],["Ink Stain","OF-IS-104","#5C605F"]],"notes":["Base must be sound: concrete of at least 20 MPa or screed of at least 15 MPa, flat within 3 mm.","Mix in a forced-action mixer over 2.5 kW, at 9.5–11 % water. Never add extra water.","Spray curing agent within 2–3 hours. Grind and polish after 24 hours.","Collect grinding slurry; keep it out of drains.","Contains cement. Read the safety data sheet before use."],"swatch":"#A9AAA5","calloutTone":"warning","calloutTitle":"Product figures","calloutBody":"Colours are indicative until samples are made.","caption":"OF-IS · Product data, Rev. 1","pdf":"/assets/6bfea0887b52da2de32d589a63eeef1c.pdf","pdfName":"Opus-Forma-OF-IS-insitu-floors-data-sheet.pdf","card":"#A9AAA5 url(/assets/0d19bcc0e83a329aad61acc3f3339174.jpg) center/cover","hero":"/assets/0d19bcc0e83a329aad61acc3f3339174.jpg","heroAlt":"Polished Ash Grey terrazzo floor with white, grey and black aggregate, beside an oak bench","heroNote":"Indicative render · Ash Grey"}};
+    const key = ALL[this.props.system] ? this.props.system : 'benchtops';
+    const s = ALL[key];
+    const split = this.state.split;
+    const fi = this.state.finish == null ? (s.defaultFinish != null ? s.defaultFinish : 1) : this.state.finish;
+    const finishes = s.finishes.map((f, i) => ({ name: f[0], code: f[1], color: f[3] ? f[2] + ' url(' + f[3] + ') center/cover' : f[2], gloss: f[3] ? false : i % 2 === 1, pressed: i === fi ? 'true' : 'false', shadow: !f[3] && i % 2 === 1 ? 'var(--gloss-inset)' : 'none', pick: () => this.setState({ finish: i }) }));
+    const sel = s.finishes[fi] || s.finishes[0];
+    return {
+      specLayout: s.specs.length > 10 ? 'spec-long' : '',
+      calloutTone: s.calloutTone, calloutTitle: s.calloutTitle, calloutBody: s.calloutBody,
+      hasHero: !!s.hero, noHero: !s.hero, hero: s.hero || '', heroAlt: s.heroAlt || '', hasHeroNote: !!s.heroNote, heroNote: s.heroNote || '',
+      hasRooms: !!(s.rooms && s.rooms.length), rooms: s.rooms || [], roomsTitle: s.roomsTitle || '', roomsNote: s.roomsNote || '',
+      hasPhotos: !!(s.photos && s.photos.length), photos: s.photos || [], photosTitle: s.photosTitle || '', photosNote: s.photosNote || '', photosAspect: s.photosAspect || '4/3', photosMin: s.photosMin || '280px',
+      finCols: s.finishes.length, finHalf: Math.ceil(s.finishes.length / 2),
+      finishHeading: (['', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight'][s.finishes.length] || s.finishes.length) + ' finishes, one material.',
+      hasDiagram: !!s.diagram, diagram: s.diagram || '', diagramAlt: s.diagramAlt || '', diagramTitle: s.diagramTitle || '', diagramBody: s.diagramBody || '',
+      slug: key, num: s.num, code: s.code, title: s.title, short: s.short, headline: s.headline, intro: s.intro,
+      swatch: s.heroSwatch || s.swatch, pdf: s.pdf, pdfName: s.pdfName,
+      crumbs: [{ label: 'Home', href: '/' }, { label: 'Systems', href: '/' }, { label: s.short }],
+      specProps: { caption: s.caption, rows: s.specs.map((r) => ({ label: r[0], value: r[1], standard: r[2] })) },
+      uses: s.uses.map((t) => ({ text: t })),
+      notes: s.notes.map((t) => ({ text: t })),
+      hasFinishes: s.finishes.length > 0,
+      finishes,
+      finishLabel: sel ? sel[0] + ' · ' + sel[1] : '',
+      hasCompare: key === 'benchtops',
+      split: split,
+      splitPct: split + '%',
+      clip: 'inset(0 ' + (100 - split) + '% 0 0)',
+      onSplit: (e) => this.setState({ split: Number(e.target.value) }),
+      related: Object.keys(ALL).filter((k) => k !== key).map((k) => ({ page: ALL[k].page, title: ALL[k].title, cat: ALL[k].short + ' · ' + ALL[k].code, intro: ALL[k].headline, swatch: ALL[k].card || ALL[k].swatch }))
+    };
+  }
+}
+</script>

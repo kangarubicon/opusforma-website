@@ -1,0 +1,118 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<x-dc>
+<helmet>
+<style>body{margin:0}
+.sh-menu{display:none}header a{color:#0C0E0E;text-decoration:none}
+.sh-nav>a,.sh-nav>div>button{color:#0C0E0E;text-decoration:none;text-underline-offset:6px;text-decoration-thickness:2px}
+.sh-nav>a:hover,.sh-nav>div>button:hover,.sh-nav>a[aria-current=page]{text-decoration:underline}
+.sh-nav>a:focus-visible,.sh-nav>div>button:focus-visible{outline:2px solid #0C0E0E!important;outline-offset:4px!important}
+@media(max-width:1080px){.sh-nav,.sh-cta{display:none!important}.sh-menu{display:inline-flex!important}}
+</style>
+</helmet>
+<header ref="{{ headerRef }}" style="position:sticky;top:0;z-index:20;background:rgba(251,251,250,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #DADAD6;font-family:'Archivo','Helvetica Neue',Arial,sans-serif;color:#0C0E0E">
+<a class="skip" href="#main">Skip to content</a>
+<div style="max-width:1240px;margin:0 auto;padding:12px 32px;display:flex;align-items:center;gap:16px 40px;position:relative">
+<a href="/" aria-label="Opus Forma home" style="display:flex;flex-direction:column;gap:4px;text-decoration:none;min-height:44px;justify-content:center">
+<span style="font-weight:500;font-size:20px;letter-spacing:-.04em;line-height:1">Opus Forma</span>
+<span style="font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:#666964">Ultra high performance concrete</span>
+</a>
+<nav class="sh-nav" aria-label="Main" style="display:flex;align-items:center;gap:4px 22px;margin-left:auto;font-family:'IBM Plex Mono',monospace;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase">
+<div ref="{{ systemsRef }}" style="position:relative">
+<button type="button" onClick="{{ toggleSystems }}" aria-expanded="{{ systemsExpanded }}" aria-controls="sh-systems" style="all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:44px;font:inherit;letter-spacing:inherit">Systems <x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="chevron-down" size="{{ 14 }}" hint-size="14px,14px"></x-import></button>
+<sc-if value="{{ systemsOpen }}" hint-placeholder-val="{{ false }}">
+<div id="sh-systems" style="position:absolute;top:100%;left:-16px;min-width:260px;background:#FFFFFF;border:1px solid #DADAD6;border-radius:2px;box-shadow:0 8px 24px rgba(12,14,14,.08);padding:8px;display:flex;flex-direction:column">
+<sc-for list="{{ systems }}" as="s" hint-placeholder-count="4">
+<a href="{{ s.page }}" aria-current="{{ s.current }}" style="display:flex;justify-content:space-between;gap:16px;padding:12px;border-radius:2px;text-transform:none;letter-spacing:0;font-family:'Archivo',sans-serif;font-size:15px"><span>{{ s.title }}</span><span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#666964">{{ s.code }}</span></a>
+</sc-for>
+</div>
+</sc-if>
+</div>
+<a href="/modular/" aria-current="{{ curModular }}" style="display:inline-flex;align-items:center;min-height:44px">Integrated Modular</a>
+<a href="/procurement/" aria-current="{{ curProcurement }}" style="display:inline-flex;align-items:center;min-height:44px">Procurement</a>
+<a href="/compliance/" hidden aria-hidden="true" tabindex="-1" aria-current="{{ curCompliance }}" style="display:none;align-items:center;min-height:44px">Compliance</a>
+<a href="/contact/" aria-current="{{ curContact }}" style="display:inline-flex;align-items:center;min-height:44px">Contact</a>
+</nav>
+<a class="sh-cta" href="/contact/" style="display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;background:#0C0E0E;color:#FBFBFA;border-radius:2px;font-weight:500;font-size:14px;text-decoration:none">Book a viewing <x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="arrow-right" size="{{ 16 }}" hint-size="16px,16px"></x-import></a>
+<button type="button" class="sh-menu" onClick="{{ toggleMenu }}" aria-expanded="{{ menuExpanded }}" aria-controls="sh-mobile" aria-label="Menu" style="cursor:pointer;margin-left:auto;width:44px;height:44px;padding:0;background:transparent;color:#0C0E0E;align-items:center;justify-content:center;border:1px solid #DADAD6;border-radius:2px">
+<x-import component-from-global-scope="OpusFormaDesignSystem_caddb5.Icon" name="{{ menuIcon }}" size="{{ 20 }}" hint-size="20px,20px"></x-import>
+</button>
+</div>
+<sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+<nav id="sh-mobile" aria-label="Mobile" style="border-top:1px solid #DADAD6;background:#FBFBFA;padding:8px 32px 24px;display:flex;flex-direction:column">
+<sc-for list="{{ mobileLinks }}" as="l" hint-placeholder-count="9">
+<a href="{{ l.href }}" aria-current="{{ l.current }}" style="display:flex;justify-content:space-between;align-items:center;min-height:48px;border-bottom:1px solid #DADAD6;font-size:17px">{{ l.label }}<span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.12em;color:#666964">{{ l.meta }}</span></a>
+</sc-for>
+<a href="/contact/" style="margin-top:20px;display:flex;align-items:center;justify-content:center;min-height:48px;background:#0C0E0E;color:#FBFBFA;border-radius:2px;font-weight:500">Book a display viewing</a>
+</nav>
+</sc-if>
+</header>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"current":{"editor":"enum","options":["home","benchtops","flooring","tiles","premix","modular","procurement","compliance","contact"],"default":"home"},"$preview":{"width":1440,"height":80}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { menuOpen: false, systemsOpen: false }; }
+  // Escape and a click outside close an open menu. The listeners exist only while one is open.
+  componentDidUpdate() { this.syncListeners(); }
+  componentWillUnmount() { this.dropListeners(); }
+  syncListeners() {
+    if (!this.state.menuOpen && !this.state.systemsOpen) { this.dropListeners(); return; }
+    if (this.onKey) return;
+    this.onKey = (e) => {
+      if (e.key !== 'Escape') return;
+      const btn = this.state.systemsOpen
+        ? this.systemsEl && this.systemsEl.querySelector('button')
+        : this.headerEl && this.headerEl.querySelector('button.sh-menu');
+      this.setState({ menuOpen: false, systemsOpen: false });
+      if (btn) btn.focus();
+    };
+    this.onOutside = (e) => {
+      const path = e.composedPath();
+      if (this.state.systemsOpen && !path.includes(this.systemsEl)) this.setState({ systemsOpen: false });
+      const inMenu = path.some((n) => n.id === 'sh-mobile' || (n.classList && n.classList.contains('sh-menu')));
+      if (this.state.menuOpen && !inMenu) this.setState({ menuOpen: false });
+    };
+    document.addEventListener('keydown', this.onKey);
+    document.addEventListener('click', this.onOutside);
+  }
+  dropListeners() {
+    if (!this.onKey) return;
+    document.removeEventListener('keydown', this.onKey);
+    document.removeEventListener('click', this.onOutside);
+    this.onKey = this.onOutside = null;
+  }
+  renderVals() {
+    const cur = this.props.current ?? 'home';
+    const systems = [
+      { key: 'benchtops', page: '/benchtops/', title: 'Culina Range benchtops', code: 'OF-BT' },
+      { key: 'flooring', page: '/flooring/', title: 'UHPC floor plates', code: 'OF-FL' },
+      { key: 'tiles', page: '/tiles/', title: 'UHPC floor tiles', code: 'OF-TL' },
+      { key: 'premix', page: '/premix/', title: 'UHPC inSitu floors', code: 'OF-IS' }
+    ];
+    const mark = (k) => (cur === k ? 'page' : undefined);
+    systems.forEach((s) => { s.current = mark(s.key); });
+    const mobileLinks = [
+      { href: '/', label: 'Home', meta: '' },
+      ...systems.map((s) => ({ href: s.page, label: s.title, meta: s.code, current: s.current })),
+      { href: '/modular/', label: 'Integrated Modular', meta: 'ADU 60' },
+      { href: '/procurement/', label: 'Procurement', meta: '' },
+      // Compliance hidden from navigation while marketing is discussed (05/12/2026)
+      // { href: '/compliance/', label: 'Compliance', meta: '' },
+      { href: '/contact/', label: 'Contact', meta: '' }
+    ];
+    return {
+      systems, mobileLinks,
+      headerRef: this.headerRef || (this.headerRef = (el) => { this.headerEl = el; }),
+      systemsRef: this.systemsRef || (this.systemsRef = (el) => { this.systemsEl = el; }),
+      menuOpen: this.state.menuOpen,
+      systemsOpen: this.state.systemsOpen,
+      menuExpanded: this.state.menuOpen ? 'true' : 'false',
+      systemsExpanded: this.state.systemsOpen ? 'true' : 'false',
+      menuIcon: this.state.menuOpen ? 'x' : 'menu',
+      curModular: mark('modular'), curProcurement: mark('procurement'), curCompliance: mark('compliance'), curContact: mark('contact'),
+      toggleMenu: () => this.setState({ menuOpen: !this.state.menuOpen }),
+      toggleSystems: () => this.setState({ systemsOpen: !this.state.systemsOpen })
+    };
+  }
+}
+</script>

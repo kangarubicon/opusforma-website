@@ -1,0 +1,537 @@
+/* Opus Forma Design System — generated from tokens.json */
+:root, [data-theme="default"] {
+  --concrete-000: #fbfbfa;
+  --concrete-050: #f4f4f2;
+  --concrete-100: #e9e9e6;
+  --concrete-200: #dadad6;
+  --concrete-300: #c2c2bd;
+  --concrete-400: #a3a4a0;
+  --concrete-500: #858783;
+  --concrete-600: #666964;
+  --concrete-700: #4a4d4a;
+  --concrete-800: #2e3130;
+  --concrete-900: #1b1d1d;
+  --ink: #0c0e0e;
+  --white: #ffffff;
+  --silica-100: #f3fbd2;
+  --silica-300: #e8fa8c;
+  --silica-400: #dcf45e;
+  --silica-500: #cdeb3c;
+  --silica-600: #a8c220;
+  --silica-700: #7c9012;
+  --green-500: #2e7d5b;
+  --green-050: #e8f2ed;
+  --amber-500: #c48a15;
+  --amber-050: #f8f0dc;
+  --red-500: #b3382c;
+  --red-050: #f7e9e7;
+  --blue-500: #3a5a78;
+  --blue-050: #eaeef2;
+  --alpha-ink-04: rgba(12,14,14,.04);
+  --alpha-ink-08: rgba(12,14,14,.08);
+  --alpha-ink-12: rgba(12,14,14,.12);
+  --alpha-ink-60: rgba(12,14,14,.60);
+  --alpha-white-10: rgba(255,255,255,.10);
+  --alpha-white-16: rgba(255,255,255,.16);
+  --alpha-white-70: rgba(255,255,255,.70);
+  --surface-page: var(--concrete-000);
+  --surface-raised: var(--white);
+  --surface-sunken: var(--concrete-050);
+  --surface-card: var(--white);
+  --surface-inverse: var(--ink);
+  --surface-inverse-raised: var(--concrete-900);
+  --surface-accent: var(--silica-500);
+  --surface-hover: var(--concrete-050);
+  --surface-active: var(--concrete-100);
+  --surface-disabled: var(--concrete-100);
+  --text-primary: var(--ink);
+  --text-secondary: var(--concrete-600);
+  --text-tertiary: var(--concrete-500);
+  --text-inverse: var(--concrete-000);
+  --text-inverse-secondary: var(--concrete-400);
+  --text-on-accent: var(--ink);
+  --text-disabled: var(--concrete-400);
+  --text-link: var(--ink);
+  --text-link-hover: var(--concrete-600);
+  --border-subtle: var(--concrete-100);
+  --border-default: var(--concrete-200);
+  --border-strong: var(--concrete-400);
+  --border-inverse: var(--alpha-white-16);
+  --border-focus: var(--ink);
+  --status-success-fg: var(--green-500);
+  --status-success-bg: var(--green-050);
+  --status-warning-fg: var(--amber-500);
+  --status-warning-bg: var(--amber-050);
+  --status-danger-fg: var(--red-500);
+  --status-danger-bg: var(--red-050);
+  --status-info-fg: var(--blue-500);
+  --status-info-bg: var(--blue-050);
+  --btn-primary-bg: var(--ink);
+  --btn-primary-fg: var(--concrete-000);
+  --btn-primary-bg-hover: var(--concrete-800);
+  --btn-accent-bg: var(--silica-500);
+  --btn-accent-bg-hover: var(--silica-400);
+  --btn-secondary-border: var(--concrete-300);
+  --eyebrow-color: var(--concrete-500);
+  --shadow-none: none;
+  --shadow-1: 0 1px 2px rgba(12,14,14,.06);
+  --shadow-2: 0 8px 24px -8px rgba(12,14,14,.16);
+  --shadow-3: 0 24px 64px -16px rgba(12,14,14,.22);
+}
+[data-theme="of-inverse"] {
+  --surface-page: var(--ink);
+  --surface-raised: var(--concrete-900);
+  --surface-sunken: #141616;
+  --surface-card: var(--concrete-900);
+  --surface-inverse: var(--ink);
+  --surface-inverse-raised: var(--concrete-900);
+  --surface-accent: var(--silica-500);
+  --surface-hover: var(--alpha-white-10);
+  --surface-active: var(--alpha-white-16);
+  --surface-disabled: var(--concrete-100);
+  --text-primary: var(--concrete-000);
+  --text-secondary: var(--concrete-400);
+  --text-tertiary: var(--concrete-500);
+  --text-inverse: var(--concrete-000);
+  --text-inverse-secondary: var(--concrete-400);
+  --text-on-accent: var(--ink);
+  --text-disabled: var(--concrete-400);
+  --text-link: var(--concrete-000);
+  --text-link-hover: var(--silica-500);
+  --border-subtle: rgba(255,255,255,.08);
+  --border-default: var(--alpha-white-16);
+  --border-strong: var(--concrete-600);
+  --border-inverse: var(--alpha-white-16);
+  --border-focus: var(--silica-500);
+  --status-success-fg: var(--green-500);
+  --status-success-bg: var(--green-050);
+  --status-warning-fg: var(--amber-500);
+  --status-warning-bg: var(--amber-050);
+  --status-danger-fg: var(--red-500);
+  --status-danger-bg: var(--red-050);
+  --status-info-fg: var(--blue-500);
+  --status-info-bg: var(--blue-050);
+  --btn-primary-bg: var(--concrete-000);
+  --btn-primary-fg: var(--ink);
+  --btn-primary-bg-hover: var(--concrete-200);
+  --btn-accent-bg: var(--silica-500);
+  --btn-accent-bg-hover: var(--silica-400);
+  --btn-secondary-border: var(--concrete-600);
+  --eyebrow-color: var(--concrete-500);
+}
+:root {
+  --space-0: 0px;
+  --space-1: 2px;
+  --space-2: 4px;
+  --space-3: 8px;
+  --space-4: 12px;
+  --space-5: 16px;
+  --space-6: 24px;
+  --space-7: 32px;
+  --space-8: 48px;
+  --space-9: 64px;
+  --space-10: 96px;
+  --space-11: 128px;
+  --space-12: 160px;
+  --border-hairline: 1px;
+  --border-heavy: 2px;
+  --container-max: 1440px;
+  --gutter: 32px;
+  --gutter-tight: 16px;
+  --control-h-sm: 32px;
+  --control-h-md: 44px;
+  --control-h-lg: 56px;
+  --radius-none: 0px;
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-pill: 999px;
+  --duration-instant: 80ms;
+  --duration-fast: 120ms;
+  --duration-base: 200ms;
+  --duration-slow: 320ms;
+  --duration-reveal: 600ms;
+  --ease-standard: cubic-bezier(.2,0,0,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --ease-in: cubic-bezier(.7,0,.84,0);
+  --leading-display: 0.98;
+  --leading-tight: 1.12;
+  --leading-heading: 1.2;
+  --leading-loose: 1.7;
+  --tracking-display: -0.035em;
+  --tracking-heading: -0.02em;
+  --tracking-mono: 0.02em;
+  --weight-light: 300;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --weight-semibold: 600;
+  --weight-bold: 700;
+  --grid-columns: 12;
+  --gloss-sheen: linear-gradient(158deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 38%);
+  --focus-ring: 0 0 0 2px #FFFFFF,0 0 0 4px #0C0E0E;
+  --focus-ring-dark: 0 0 0 2px #0C0E0E,0 0 0 4px #CDEB3C;
+  --transition-control: background-color 120ms cubic-bezier(.2,0,0,1),color 120ms cubic-bezier(.2,0,0,1),border-color 120ms cubic-bezier(.2,0,0,1),box-shadow 120ms cubic-bezier(.2,0,0,1);
+  --font-display: "Archivo","Helvetica Neue",Arial,sans-serif;
+  --font-sans: "Archivo","Helvetica Neue",Arial,sans-serif;
+  --font-mono: "IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+  --text-text-display-xl: 400 88px/1.4 var(--font-sans);
+  --text-text-display-l: 400 64px/1.4 var(--font-sans);
+  --text-text-display-m: 400 48px/1.4 var(--font-sans);
+  --text-text-h1: 400 36px/1.4 var(--font-sans);
+  --text-text-h2: 400 28px/1.4 var(--font-sans);
+  --text-text-h3: 400 22px/1.4 var(--font-sans);
+  --text-text-body-l: 400 18px/1.4 var(--font-sans);
+  --text-text-body: 400 16px/1.55 var(--font-sans);
+  --text-text-body-s: 400 14px/1.4 var(--font-sans);
+  --text-text-label: 400 12px/1.4 var(--font-sans);
+  --text-text-caption: 400 11px/1.4 var(--font-sans);
+  --text-container-text: 400 680px/1.4 var(--font-sans);
+  --text-body: 400 16px/1.55 var(--font-sans); /* From `body` in tokens/base.css. */
+}
+.text-display-xl {
+  font-family: var(--font-sans);
+  font-size: 88px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-display-l {
+  font-family: var(--font-sans);
+  font-size: 64px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-display-m {
+  font-family: var(--font-sans);
+  font-size: 48px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-h1 {
+  font-family: var(--font-sans);
+  font-size: 36px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-h2 {
+  font-family: var(--font-sans);
+  font-size: 28px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-h3 {
+  font-family: var(--font-sans);
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-body-l {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+.text-body-s {
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.text-label {
+  font-family: var(--font-sans);
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+}
+.text-caption {
+  font-family: var(--font-sans);
+  font-size: 11px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.container-text {
+  font-family: var(--font-sans);
+  font-size: 680px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  font-weight: 400;
+  letter-spacing: 0em;
+}
+/* Opus Forma — global CSS entry. Imports only. */
+/* Webfonts. NOTE: no brand font binaries were supplied — these are Google Fonts
+   substitutions chosen to match the reference sites (industrial grotesque + technical mono).
+   Replace with licensed binaries + local @font-face when available. */
+
+
+:root{
+  --font-display:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --font-sans:"Archivo","Helvetica Neue",Arial,sans-serif;
+  --font-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+
+:root{
+  /* Concrete — cool neutral ramp, the brand's primary material */
+  --concrete-000:#FBFBFA;
+  --concrete-050:#F4F4F2;
+  --concrete-100:#E9E9E6;
+  --concrete-200:#DADAD6;
+  --concrete-300:#C2C2BD;
+  --concrete-400:#A3A4A0;
+  --concrete-500:#858783;
+  --concrete-600:#666964;
+  --concrete-700:#4A4D4A;
+  --concrete-800:#2E3130;
+  --concrete-900:#1B1D1D;
+  --ink:#0C0E0E;
+  --white:#FFFFFF;
+
+  /* Silica — the single hi-vis accent. Site safety lime, used sparingly. */
+  --silica-100:#F3FBD2;
+  --silica-300:#E8FA8C;
+  --silica-400:#DCF45E;
+  --silica-500:#CDEB3C;
+  --silica-600:#A8C220;
+  --silica-700:#7C9012;
+
+  /* Semantic hues — desaturated so they sit inside the grey system */
+  --green-500:#2E7D5B;
+  --green-050:#E8F2ED;
+  --amber-500:#C48A15;
+  --amber-050:#F8F0DC;
+  --red-500:#B3382C;
+  --red-050:#F7E9E7;
+  --blue-500:#3A5A78;
+  --blue-050:#EAEEF2;
+
+  /* Alpha utilities */
+  --alpha-ink-04:rgba(12,14,14,.04);
+  --alpha-ink-08:rgba(12,14,14,.08);
+  --alpha-ink-12:rgba(12,14,14,.12);
+  --alpha-ink-60:rgba(12,14,14,.60);
+  --alpha-white-10:rgba(255,255,255,.10);
+  --alpha-white-16:rgba(255,255,255,.16);
+  --alpha-white-70:rgba(255,255,255,.70);
+}
+
+:root{
+  /* Sizes — 1920/desktop scale. Display sizes are clamped in base.css utilities. */
+  --text-display-xl:88px;
+  --text-display-l:64px;
+  --text-display-m:48px;
+  --text-h1:36px;
+  --text-h2:28px;
+  --text-h3:22px;
+  --text-body-l:18px;
+  --text-body:16px;
+  --text-body-s:14px;
+  --text-label:12px;
+  --text-caption:11px;
+
+  --leading-display:0.98;
+  --leading-tight:1.12;
+  --leading-heading:1.2;
+  --leading-body:1.55;
+  --leading-loose:1.7;
+
+  --tracking-display:-0.035em;
+  --tracking-heading:-0.02em;
+  --tracking-body:0em;
+  --tracking-label:0.14em;
+  --tracking-mono:0.02em;
+
+  --weight-light:300;
+  --weight-regular:400;
+  --weight-medium:500;
+  --weight-semibold:600;
+  --weight-bold:700;
+}
+
+:root{
+  --space-0:0px;
+  --space-1:2px;
+  --space-2:4px;
+  --space-3:8px;
+  --space-4:12px;
+  --space-5:16px;
+  --space-6:24px;
+  --space-7:32px;
+  --space-8:48px;
+  --space-9:64px;
+  --space-10:96px;
+  --space-11:128px;
+  --space-12:160px;
+
+  /* Radii — the brand is square. Radius is a functional exception, never decoration. */
+  --radius-none:0px;
+  --radius-sm:2px;
+  --radius-md:4px;
+  --radius-pill:999px;
+
+  /* Borders */
+  --border-hairline:1px;
+  --border-heavy:2px;
+
+  /* Layout */
+  --container-max:1440px;
+  --container-text:680px;
+  --gutter:32px;
+  --gutter-tight:16px;
+  --grid-columns:12; /* @kind other */
+  --control-h-sm:32px;
+  --control-h-md:44px;
+  --control-h-lg:56px;
+}
+
+:root{
+  /* Elevation is scarce: hairline borders do most of the separation work. */
+  --shadow-none:none;
+  --shadow-1:0 1px 2px rgba(12,14,14,.06);
+  --shadow-2:0 8px 24px -8px rgba(12,14,14,.16);
+  --shadow-3:0 24px 64px -16px rgba(12,14,14,.22);
+  /* Gloss: the coated-surface highlight. Only on finish swatches / coated product art. */
+  --gloss-inset:inset 0 1px 0 rgba(255,255,255,.55);
+  --gloss-sheen:linear-gradient(158deg,rgba(255,255,255,.55) 0%,rgba(255,255,255,0) 38%); /* @kind other */
+  --focus-ring:0 0 0 2px var(--white),0 0 0 4px var(--ink);
+  --focus-ring-dark:0 0 0 2px var(--ink),0 0 0 4px var(--silica-500);
+}
+
+:root{
+  --duration-instant:80ms; /* @kind other */
+  --duration-fast:120ms; /* @kind other */
+  --duration-base:200ms; /* @kind other */
+  --duration-slow:320ms; /* @kind other */
+  --duration-reveal:600ms; /* @kind other */
+  /* No bounce, no overshoot. Material moves like a slab: decisive, damped. */
+  --ease-standard:cubic-bezier(.2,0,0,1); /* @kind other */
+  --ease-out:cubic-bezier(.16,1,.3,1); /* @kind other */
+  --ease-in:cubic-bezier(.7,0,.84,0); /* @kind other */
+  --transition-control:background-color var(--duration-fast) var(--ease-standard),color var(--duration-fast) var(--ease-standard),border-color var(--duration-fast) var(--ease-standard),box-shadow var(--duration-fast) var(--ease-standard); /* @kind other */
+}
+
+:root{
+  /* Surfaces */
+  --surface-page:var(--concrete-000);
+  --surface-raised:var(--white);
+  --surface-sunken:var(--concrete-050);
+  --surface-card:var(--white);
+  --surface-inverse:var(--ink);
+  --surface-inverse-raised:var(--concrete-900);
+  --surface-accent:var(--silica-500);
+  --surface-hover:var(--concrete-050);
+  --surface-active:var(--concrete-100);
+  --surface-disabled:var(--concrete-100);
+
+  /* Text */
+  --text-primary:var(--ink);
+  --text-secondary:var(--concrete-600);
+  --text-tertiary:var(--concrete-500);
+  --text-inverse:var(--concrete-000);
+  --text-inverse-secondary:var(--concrete-400);
+  --text-on-accent:var(--ink);
+  --text-disabled:var(--concrete-400);
+  --text-link:var(--ink);
+  --text-link-hover:var(--concrete-600);
+
+  /* Borders */
+  --border-subtle:var(--concrete-100);
+  --border-default:var(--concrete-200);
+  --border-strong:var(--concrete-400);
+  --border-inverse:var(--alpha-white-16);
+  --border-focus:var(--ink);
+
+  /* Status */
+  --status-success-fg:var(--green-500);
+  --status-success-bg:var(--green-050);
+  --status-warning-fg:var(--amber-500);
+  --status-warning-bg:var(--amber-050);
+  --status-danger-fg:var(--red-500);
+  --status-danger-bg:var(--red-050);
+  --status-info-fg:var(--blue-500);
+  --status-info-bg:var(--blue-050);
+
+  /* Component-level */
+  --btn-primary-bg:var(--ink);
+  --btn-primary-fg:var(--concrete-000);
+  --btn-primary-bg-hover:var(--concrete-800);
+  --btn-accent-bg:var(--silica-500);
+  --btn-accent-bg-hover:var(--silica-400);
+  --btn-secondary-border:var(--concrete-300);
+  --eyebrow-color:var(--concrete-500);
+}
+
+/* Inverse scope: dark slabs (footers, spec panels, hero blocks) */
+.of-inverse{
+  --surface-page:var(--ink);
+  --surface-raised:var(--concrete-900);
+  --surface-card:var(--concrete-900);
+  --surface-sunken:#141616;
+  --surface-hover:var(--alpha-white-10);
+  --surface-active:var(--alpha-white-16);
+  --text-primary:var(--concrete-000);
+  --text-secondary:var(--concrete-400);
+  --text-tertiary:var(--concrete-500);
+  --text-link:var(--concrete-000);
+  --text-link-hover:var(--silica-500);
+  --border-subtle:rgba(255,255,255,.08);
+  --border-default:var(--alpha-white-16);
+  --border-strong:var(--concrete-600);
+  --border-focus:var(--silica-500);
+  --btn-primary-bg:var(--concrete-000);
+  --btn-primary-fg:var(--ink);
+  --btn-primary-bg-hover:var(--concrete-200);
+  --btn-secondary-border:var(--concrete-600);
+  --eyebrow-color:var(--concrete-500);
+  color:var(--text-primary);
+  background:var(--surface-page);
+}
+
+/* Minimal base layer: resets + the few typographic utilities the brand reuses. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{margin:0;background:var(--surface-page);color:var(--text-primary);font-family:var(--font-sans);font-size:var(--text-body);line-height:var(--leading-body);letter-spacing:var(--tracking-body)}
+h1,h2,h3,h4,p,figure,blockquote{margin:0}
+img,svg,video{display:block;max-width:100%}
+button,input,select,textarea{font:inherit;color:inherit}
+::selection{background:var(--silica-500);color:var(--ink)}
+a{color:var(--text-link);text-decoration:none;border-bottom:1px solid var(--alpha-ink-12);transition:color var(--duration-fast) var(--ease-standard),border-color var(--duration-fast) var(--ease-standard)}
+a:hover{color:var(--text-link-hover);border-bottom-color:currentColor}
+.of-inverse a{border-bottom-color:var(--alpha-white-16)}
+
+.of-display{font-family:var(--font-display);font-weight:var(--weight-medium);font-size:clamp(40px,6vw,var(--text-display-l));line-height:var(--leading-display);letter-spacing:var(--tracking-display);text-wrap:balance}
+.of-display--xl{font-size:clamp(48px,8vw,var(--text-display-xl))}
+.of-h1{font-family:var(--font-display);font-weight:var(--weight-medium);font-size:var(--text-h1);line-height:var(--leading-heading);letter-spacing:var(--tracking-heading)}
+.of-h2{font-family:var(--font-display);font-weight:var(--weight-medium);font-size:var(--text-h2);line-height:var(--leading-heading);letter-spacing:var(--tracking-heading)}
+.of-h3{font-family:var(--font-display);font-weight:var(--weight-medium);font-size:var(--text-h3);line-height:var(--leading-tight);letter-spacing:var(--tracking-heading)}
+.of-lede{font-size:var(--text-body-l);line-height:var(--leading-body);color:var(--text-secondary);text-wrap:pretty}
+.of-body{font-size:var(--text-body);line-height:var(--leading-body);color:var(--text-secondary);text-wrap:pretty}
+.of-eyebrow{font-family:var(--font-mono);font-size:var(--text-label);font-weight:var(--weight-regular);line-height:1;letter-spacing:var(--tracking-label);text-transform:uppercase;color:var(--eyebrow-color)}
+.of-data{font-family:var(--font-mono);font-size:var(--text-body-s);letter-spacing:var(--tracking-mono);font-variant-numeric:tabular-nums}
+
+/* Materials: flat tinted planes stand in for concrete. Never a decorative gradient. */
+.of-slab{background:var(--concrete-100);border:1px solid var(--border-default)}
+.of-hatch{background-image:repeating-linear-gradient(45deg,var(--alpha-ink-08) 0 1px,transparent 1px 6px)}
+.of-rule{height:1px;background:var(--border-default);border:0}
+
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01ms !important;transition-duration:.01ms !important}}
+

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://opusforma.com.au/sitemap.xml
